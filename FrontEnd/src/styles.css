@@ -1,0 +1,13 @@
+body{
+  background:#eee;
+  font-family:sans-serif;
+}
+
+table{
+ border: 1px solid #000;
+}
+
+input{
+ display:block;
+ margin:5px;
+}
